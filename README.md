@@ -4,7 +4,7 @@ Dashboard interaktif berbasis **Tableau** untuk menganalisis populasi kendaraan 
 
 ## Dashboard Preview
 
-![Electric-Vehicle](Electric_Vehicle.jpg)
+![electric-vehicle](Electric_Vehicle.jpg)
 
 ## Key Metrics Overview
 
